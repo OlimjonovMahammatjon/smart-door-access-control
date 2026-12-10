@@ -1,0 +1,8 @@
+.venv/
+venv/
+__pycache__/
+*.pyc
+*.db
+known_faces/*
+!known_faces/.gitkeep
+.DS_Store
