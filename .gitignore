@@ -6,3 +6,4 @@ __pycache__/
 known_faces/*
 !known_faces/.gitkeep
 .DS_Store
+.idea/
